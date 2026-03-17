@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/App-Store/static/css/main.5d966cc5.css",
+    "main.js": "/App-Store/static/js/main.56ceadf2.js",
+    "static/js/453.825dd574.chunk.js": "/App-Store/static/js/453.825dd574.chunk.js",
+    "index.html": "/App-Store/index.html",
+    "main.5d966cc5.css.map": "/App-Store/static/css/main.5d966cc5.css.map",
+    "main.56ceadf2.js.map": "/App-Store/static/js/main.56ceadf2.js.map",
+    "453.825dd574.chunk.js.map": "/App-Store/static/js/453.825dd574.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5d966cc5.css",
+    "static/js/main.56ceadf2.js"
+  ]
+}
